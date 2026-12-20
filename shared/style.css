@@ -173,3 +173,20 @@ button.on, .seg button.on { background: var(--accent); border-color: var(--accen
   background: rgba(255, 255, 255, .85); color: var(--text); border: none; box-shadow: none; text-shadow: none; }
 .placed-x:hover { background: #fff; color: var(--rec); }
 .placed.selected { outline: 4px solid var(--text); outline-offset: 1px; }
+
+/* ---- "How it works" help (text in shared/help.js) ---- */
+.help-btn { min-height: 36px; padding: 0 12px; font-size: .95rem; }
+.help-btn.on, .help-btn.on:hover { background: #eef4ff; border-color: var(--accent); color: var(--accent-dark); }
+.help-card, .help-intro { background: #fffbea; border: 1px solid #f0d98a; border-radius: var(--radius); padding: 10px 16px; margin: 0 0 14px; max-width: 900px; box-shadow: var(--shadow); }
+.help-card[hidden] { display: none; }
+.help-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.help-head b { font-size: 1.05rem; }
+.help-close { min-height: 36px; padding: 0 14px; }
+.help-steps { margin: 6px 0 4px; padding-left: 1.6em; }
+.help-steps li { margin: 3px 0; line-height: 1.4; }
+.help-group { margin-top: 6px; font-weight: 700; color: var(--accent-dark); font-size: .9rem; text-transform: uppercase; letter-spacing: .03em; }
+.help-tip { margin: 6px 0 2px; color: var(--muted, #555); font-size: .92rem; }
+.help-intro p { margin: 6px 0; line-height: 1.45; }
+.help-intro.flash { animation: help-flash 1.2s ease-out; }
+@keyframes help-flash { 0% { box-shadow: 0 0 0 4px var(--accent); } 100% { box-shadow: var(--shadow); } }
+body.help-open .lead { display: none; } /* the card says it all; the one-line lead returns when the card is closed */

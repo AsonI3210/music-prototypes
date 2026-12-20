@@ -4,6 +4,7 @@
 // It is remembered per browser (localStorage mp.researcher); ?researcher=1 / ?researcher=0 sets it.
 // No visible switch, so children can't flip it. Shift+R toggles it; a small
 // "🔬 Researcher mode" badge in the header shows when it is on (click the badge to turn it off).
+import { mountHelp, HELP } from './help.js';
 const KEY = 'mp.researcher';
 
 export function isResearcher() {
@@ -50,6 +51,7 @@ export function mountHeader({ page, title, root = '../', lead = '' }) {
     <div class="app-bar">
       <h1 class="app-title">${title}</h1>
       <nav class="app-nav">${PAGES.map(p => `<a href="${root}${p.href}" class="${p.id === page ? 'current' : ''}${p.researcher && p.id !== page ? ' researcher-only' : ''}"${p.id === page ? ' aria-current="page"' : ''}>${p.label}</a>`).join('')}</nav>
+      ${HELP[page] ? '<button type="button" class="help-btn" id="helpBtn" title="How this page works">❓ Help</button>' : ''}
       <button type="button" class="researcher-badge researcher-only" id="researcherBadge" title="Researcher mode is on (Shift+R toggles it). Click to turn it off.">🔬 Researcher mode</button>
     </div>`;
   const transport = document.getElementById('transport');
@@ -61,6 +63,9 @@ export function mountHeader({ page, title, root = '../', lead = '' }) {
     p.innerHTML = lead;
     header.after(p);
   }
+  // "How it works" card / home intro (text in shared/help.js); the ❓ Help button reopens it
+  const openHelp = mountHelp(page, header.nextElementSibling?.classList.contains('lead') ? header.nextElementSibling : header);
+  if (openHelp) header.querySelector('#helpBtn').onclick = openHelp;
   // header height -> CSS var (scroll-padding so scrolled-to controls are never hidden under the sticky header)
   const setH = () => document.documentElement.style.setProperty('--header-h', `${header.offsetHeight}px`);
   setH();
