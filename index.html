@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>Music interface prototypes</title>
+<link rel="stylesheet" href="shared/style.css">
+<style>
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 8px; }
+  .cards a.card { display: flex; flex-direction: column; gap: 6px; padding: 18px; text-decoration: none; color: inherit; min-height: 150px; transition: transform .1s, box-shadow .1s; }
+  .cards a.card:hover { transform: translateY(-2px); box-shadow: 0 4px 16px rgba(20, 30, 50, .12); }
+  .cards .big { font-size: 2.4rem; line-height: 1; }
+  .cards b { font-size: 1.15rem; }
+  .cards .go { margin-top: auto; color: var(--accent-dark); font-weight: 600; }
+  .howto { margin: 4px 0 14px; padding: 10px 14px; border-radius: 12px; background: #fff8e1; border: 1px solid #f0d98a; }
+  .tools { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+  .tools a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 16px; border-radius: 12px; background: #fff; border: 1px solid var(--border); text-decoration: none; color: var(--text); font-weight: 600; box-shadow: var(--shadow); }
+</style>
+</head>
+<body>
+<script type="module">import { mountHeader } from './shared/ui.js'; mountHeader({ page: 'home', title: '🎵 Music prototypes', root: '', lead: 'Pick a way to make music. Use Chrome, and allow the microphone or camera when asked.' });</script>
+<p class="howto"><b>How to use:</b> open this in <b>Chrome on a laptop or desktop</b> · <b>allow the microphone and camera</b> when asked · <b>headphones</b> recommended · the paper prototype needs a <b>white sheet of paper</b> and <b>brightly coloured objects</b>.</p>
+<div class="cards">
+  <a class="card" href="p4-dragdrop/"><span class="big">🧱</span><b>Music blocks</b><span class="muted">P4 – 12 ready-made loops. Drag them into a song. Everything fits together.</span><span class="go">Start →</span></a>
+  <a class="card" href="p1-voice/"><span class="big">🎤</span><b>Voice music</b><span class="muted">P1 – Record your voice or any sound, change it, build a song.</span><span class="go">Start →</span></a>
+  <a class="card" href="p2-vision/"><span class="big">📄</span><b>Music on paper</b><span class="muted">P2 – A webcam watches coloured things on a sheet of paper.</span><span class="go">Start →</span></a>
+</div>
+<div class="tools">
+  <a href="diagnostics/">🩺 Diagnostics – check mic, speakers, camera, speed (run this first)</a>
+  <a href="shared/test.html" class="researcher-only">🧪 Engine + grid test</a>
+</div>
+</body>
+</html>

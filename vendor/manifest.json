@@ -1,0 +1,517 @@
+[
+ {
+  "path": "tone/Tone.js",
+  "source": "https://unpkg.com/tone@14.7.58/build/Tone.js",
+  "bytes": 347852
+ },
+ {
+  "path": "magenta/magentamusic.js",
+  "source": "https://cdn.jsdelivr.net/npm/@magenta/music@1.23.1/dist/magentamusic.js",
+  "bytes": 2494289
+ },
+ {
+  "path": "spice/model.json",
+  "source": "https://tfhub.dev/google/tfjs-model/spice/2/default/1/model.json?tfjs-format=file",
+  "bytes": 80491
+ },
+ {
+  "path": "spice/group1-shard1of3.bin",
+  "source": "https://tfhub.dev/google/tfjs-model/spice/2/default/1/group1-shard1of3.bin?tfjs-format=file",
+  "bytes": 4194304
+ },
+ {
+  "path": "spice/group1-shard2of3.bin",
+  "source": "https://tfhub.dev/google/tfjs-model/spice/2/default/1/group1-shard2of3.bin?tfjs-format=file",
+  "bytes": 4194304
+ },
+ {
+  "path": "spice/group1-shard3of3.bin",
+  "source": "https://tfhub.dev/google/tfjs-model/spice/2/default/1/group1-shard3of3.bin?tfjs-format=file",
+  "bytes": 294016
+ },
+ {
+  "path": "ddsp/violin/model.json",
+  "source": "https://storage.googleapis.com/magentadata/js/checkpoints/ddsp/violin/model.json",
+  "bytes": 381158
+ },
+ {
+  "path": "ddsp/violin/group1-shard1of1.bin",
+  "source": "https://storage.googleapis.com/magentadata/js/checkpoints/ddsp/violin/group1-shard1of1.bin",
+  "bytes": 3888160
+ },
+ {
+  "path": "ddsp/violin/settings.json",
+  "source": "https://storage.googleapis.com/magentadata/js/checkpoints/ddsp/violin/settings.json",
+  "bytes": 171
+ },
+ {
+  "path": "ddsp/flute/model.json",
+  "source": "https://storage.googleapis.com/magentadata/js/checkpoints/ddsp/flute/model.json",
+  "bytes": 381158
+ },
+ {
+  "path": "ddsp/flute/group1-shard1of1.bin",
+  "source": "https://storage.googleapis.com/magentadata/js/checkpoints/ddsp/flute/group1-shard1of1.bin",
+  "bytes": 3888160
+ },
+ {
+  "path": "ddsp/flute/settings.json",
+  "source": "https://storage.googleapis.com/magentadata/js/checkpoints/ddsp/flute/settings.json",
+  "bytes": 171
+ },
+ {
+  "path": "ddsp/trumpet/model.json",
+  "source": "https://storage.googleapis.com/magentadata/js/checkpoints/ddsp/trumpet/model.json",
+  "bytes": 381158
+ },
+ {
+  "path": "ddsp/trumpet/group1-shard1of1.bin",
+  "source": "https://storage.googleapis.com/magentadata/js/checkpoints/ddsp/trumpet/group1-shard1of1.bin",
+  "bytes": 3888160
+ },
+ {
+  "path": "ddsp/trumpet/settings.json",
+  "source": "https://storage.googleapis.com/magentadata/js/checkpoints/ddsp/trumpet/settings.json",
+  "bytes": 173
+ },
+ {
+  "path": "ddsp/tenor_saxophone/model.json",
+  "source": "https://storage.googleapis.com/magentadata/js/checkpoints/ddsp/tenor_saxophone/model.json",
+  "bytes": 381158
+ },
+ {
+  "path": "ddsp/tenor_saxophone/group1-shard1of1.bin",
+  "source": "https://storage.googleapis.com/magentadata/js/checkpoints/ddsp/tenor_saxophone/group1-shard1of1.bin",
+  "bytes": 3888160
+ },
+ {
+  "path": "ddsp/tenor_saxophone/settings.json",
+  "source": "https://storage.googleapis.com/magentadata/js/checkpoints/ddsp/tenor_saxophone/settings.json",
+  "bytes": 171
+ },
+ {
+  "path": "mediapipe/vision_bundle.mjs",
+  "source": "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/vision_bundle.mjs",
+  "bytes": 136870
+ },
+ {
+  "path": "mediapipe/wasm/vision_wasm_internal.js",
+  "source": "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm/vision_wasm_internal.js",
+  "bytes": 209826
+ },
+ {
+  "path": "mediapipe/wasm/vision_wasm_internal.wasm",
+  "source": "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm/vision_wasm_internal.wasm",
+  "bytes": 9423986
+ },
+ {
+  "path": "mediapipe/wasm/vision_wasm_nosimd_internal.js",
+  "source": "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm/vision_wasm_nosimd_internal.js",
+  "bytes": 209735
+ },
+ {
+  "path": "mediapipe/wasm/vision_wasm_nosimd_internal.wasm",
+  "source": "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm/vision_wasm_nosimd_internal.wasm",
+  "bytes": 9294247
+ },
+ {
+  "path": "mediapipe/efficientdet_lite0.tflite",
+  "source": "https://storage.googleapis.com/mediapipe-models/object_detector/efficientdet_lite0/int8/1/efficientdet_lite0.tflite",
+  "bytes": 4602795
+ },
+ {
+  "path": "mediapipe/hand_landmarker.task",
+  "source": "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task",
+  "bytes": 7819105
+ },
+ {
+  "path": "samples/violin/G3.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/violin/G3.mp3",
+  "bytes": 400672
+ },
+ {
+  "path": "samples/violin/C4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/violin/C4.mp3",
+  "bytes": 318666
+ },
+ {
+  "path": "samples/violin/E4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/violin/E4.mp3",
+  "bytes": 329934
+ },
+ {
+  "path": "samples/violin/A4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/violin/A4.mp3",
+  "bytes": 339950
+ },
+ {
+  "path": "samples/violin/C5.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/violin/C5.mp3",
+  "bytes": 341202
+ },
+ {
+  "path": "samples/violin/E5.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/violin/E5.mp3",
+  "bytes": 323048
+ },
+ {
+  "path": "samples/violin/A5.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/violin/A5.mp3",
+  "bytes": 271716
+ },
+ {
+  "path": "samples/violin/C6.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/violin/C6.mp3",
+  "bytes": 295504
+ },
+ {
+  "path": "samples/violin/E6.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/violin/E6.mp3",
+  "bytes": 322422
+ },
+ {
+  "path": "samples/violin/A6.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/violin/A6.mp3",
+  "bytes": 280480
+ },
+ {
+  "path": "samples/flute/C4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/flute/C4.mp3",
+  "bytes": 190962
+ },
+ {
+  "path": "samples/flute/E4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/flute/E4.mp3",
+  "bytes": 255440
+ },
+ {
+  "path": "samples/flute/A4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/flute/A4.mp3",
+  "bytes": 193466
+ },
+ {
+  "path": "samples/flute/C5.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/flute/C5.mp3",
+  "bytes": 183450
+ },
+ {
+  "path": "samples/flute/E5.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/flute/E5.mp3",
+  "bytes": 195970
+ },
+ {
+  "path": "samples/flute/A5.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/flute/A5.mp3",
+  "bytes": 177190
+ },
+ {
+  "path": "samples/flute/C6.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/flute/C6.mp3",
+  "bytes": 176564
+ },
+ {
+  "path": "samples/flute/E6.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/flute/E6.mp3",
+  "bytes": 145264
+ },
+ {
+  "path": "samples/flute/A6.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/flute/A6.mp3",
+  "bytes": 133370
+ },
+ {
+  "path": "samples/trumpet/F3.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/trumpet/F3.mp3",
+  "bytes": 104574
+ },
+ {
+  "path": "samples/trumpet/A3.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/trumpet/A3.mp3",
+  "bytes": 113964
+ },
+ {
+  "path": "samples/trumpet/C4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/trumpet/C4.mp3",
+  "bytes": 112086
+ },
+ {
+  "path": "samples/trumpet/F4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/trumpet/F4.mp3",
+  "bytes": 134622
+ },
+ {
+  "path": "samples/trumpet/G4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/trumpet/G4.mp3",
+  "bytes": 174060
+ },
+ {
+  "path": "samples/trumpet/D5.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/trumpet/D5.mp3",
+  "bytes": 136500
+ },
+ {
+  "path": "samples/trumpet/F5.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/trumpet/F5.mp3",
+  "bytes": 138378
+ },
+ {
+  "path": "samples/trumpet/A5.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/trumpet/A5.mp3",
+  "bytes": 171556
+ },
+ {
+  "path": "samples/trumpet/C6.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/trumpet/C6.mp3",
+  "bytes": 150272
+ },
+ {
+  "path": "samples/saxophone/D3.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/saxophone/D3.mp3",
+  "bytes": 120850
+ },
+ {
+  "path": "samples/saxophone/F3.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/saxophone/F3.mp3",
+  "bytes": 123354
+ },
+ {
+  "path": "samples/saxophone/B3.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/saxophone/B3.mp3",
+  "bytes": 173434
+ },
+ {
+  "path": "samples/saxophone/C4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/saxophone/C4.mp3",
+  "bytes": 150272
+ },
+ {
+  "path": "samples/saxophone/E4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/saxophone/E4.mp3",
+  "bytes": 165922
+ },
+ {
+  "path": "samples/saxophone/G4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/saxophone/G4.mp3",
+  "bytes": 146516
+ },
+ {
+  "path": "samples/saxophone/A4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/saxophone/A4.mp3",
+  "bytes": 150898
+ },
+ {
+  "path": "samples/saxophone/C5.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/saxophone/C5.mp3",
+  "bytes": 144638
+ },
+ {
+  "path": "samples/saxophone/E5.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/saxophone/E5.mp3",
+  "bytes": 139630
+ },
+ {
+  "path": "samples/saxophone/G5.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/saxophone/G5.mp3",
+  "bytes": 159036
+ },
+ {
+  "path": "samples/piano/C2.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/piano/C2.mp3",
+  "bytes": 429468
+ },
+ {
+  "path": "samples/piano/E2.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/piano/E2.mp3",
+  "bytes": 237912
+ },
+ {
+  "path": "samples/piano/A2.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/piano/A2.mp3",
+  "bytes": 230400
+ },
+ {
+  "path": "samples/piano/C3.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/piano/C3.mp3",
+  "bytes": 262326
+ },
+ {
+  "path": "samples/piano/E3.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/piano/E3.mp3",
+  "bytes": 185328
+ },
+ {
+  "path": "samples/piano/A3.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/piano/A3.mp3",
+  "bytes": 200352
+ },
+ {
+  "path": "samples/piano/C4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/piano/C4.mp3",
+  "bytes": 239164
+ },
+ {
+  "path": "samples/piano/E4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/piano/E4.mp3",
+  "bytes": 140882
+ },
+ {
+  "path": "samples/piano/A4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/piano/A4.mp3",
+  "bytes": 159036
+ },
+ {
+  "path": "samples/piano/C5.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/piano/C5.mp3",
+  "bytes": 177190
+ },
+ {
+  "path": "samples/piano/E5.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/piano/E5.mp3",
+  "bytes": 128988
+ },
+ {
+  "path": "samples/piano/A5.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/piano/A5.mp3",
+  "bytes": 122728
+ },
+ {
+  "path": "samples/piano/C6.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/piano/C6.mp3",
+  "bytes": 100192
+ },
+ {
+  "path": "samples/bass-electric/E1.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/bass-electric/E1.mp3",
+  "bytes": 450752
+ },
+ {
+  "path": "samples/bass-electric/G1.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/bass-electric/G1.mp3",
+  "bytes": 428216
+ },
+ {
+  "path": "samples/bass-electric/E2.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/bass-electric/E2.mp3",
+  "bytes": 316162
+ },
+ {
+  "path": "samples/bass-electric/G2.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/bass-electric/G2.mp3",
+  "bytes": 316162
+ },
+ {
+  "path": "samples/bass-electric/E3.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/bass-electric/E3.mp3",
+  "bytes": 248554
+ },
+ {
+  "path": "samples/bass-electric/G3.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/bass-electric/G3.mp3",
+  "bytes": 248554
+ },
+ {
+  "path": "samples/guitar-acoustic/D2.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/guitar-acoustic/D2.mp3",
+  "bytes": 279228
+ },
+ {
+  "path": "samples/guitar-acoustic/G2.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/guitar-acoustic/G2.mp3",
+  "bytes": 332438
+ },
+ {
+  "path": "samples/guitar-acoustic/C3.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/guitar-acoustic/C3.mp3",
+  "bytes": 331812
+ },
+ {
+  "path": "samples/guitar-acoustic/E3.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/guitar-acoustic/E3.mp3",
+  "bytes": 246050
+ },
+ {
+  "path": "samples/guitar-acoustic/A3.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/guitar-acoustic/A3.mp3",
+  "bytes": 105200
+ },
+ {
+  "path": "samples/guitar-acoustic/C4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/guitar-acoustic/C4.mp3",
+  "bytes": 83916
+ },
+ {
+  "path": "samples/guitar-acoustic/E4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/guitar-acoustic/E4.mp3",
+  "bytes": 109582
+ },
+ {
+  "path": "samples/guitar-acoustic/A4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/guitar-acoustic/A4.mp3",
+  "bytes": 97688
+ },
+ {
+  "path": "samples/guitar-acoustic/C5.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/guitar-acoustic/C5.mp3",
+  "bytes": 82664
+ },
+ {
+  "path": "samples/xylophone/G4.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/xylophone/G4.mp3",
+  "bytes": 88298
+ },
+ {
+  "path": "samples/xylophone/C5.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/xylophone/C5.mp3",
+  "bytes": 82664
+ },
+ {
+  "path": "samples/xylophone/G5.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/xylophone/G5.mp3",
+  "bytes": 62006
+ },
+ {
+  "path": "samples/xylophone/C6.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/xylophone/C6.mp3",
+  "bytes": 46982
+ },
+ {
+  "path": "samples/xylophone/G6.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/xylophone/G6.mp3",
+  "bytes": 40096
+ },
+ {
+  "path": "samples/xylophone/C7.mp3",
+  "source": "https://nbrosowsky.github.io/tonejs-instruments/samples/xylophone/C7.mp3",
+  "bytes": 36966
+ },
+ {
+  "path": "drums/acoustic-kit/kick.mp3",
+  "source": "https://tonejs.github.io/audio/drum-samples/acoustic-kit/kick.mp3",
+  "bytes": 6720
+ },
+ {
+  "path": "drums/acoustic-kit/snare.mp3",
+  "source": "https://tonejs.github.io/audio/drum-samples/acoustic-kit/snare.mp3",
+  "bytes": 6379
+ },
+ {
+  "path": "drums/acoustic-kit/hihat.mp3",
+  "source": "https://tonejs.github.io/audio/drum-samples/acoustic-kit/hihat.mp3",
+  "bytes": 5030
+ },
+ {
+  "path": "drums/Kit8/kick.mp3",
+  "source": "https://tonejs.github.io/audio/drum-samples/Kit8/kick.mp3",
+  "bytes": 3592
+ },
+ {
+  "path": "drums/Kit8/snare.mp3",
+  "source": "https://tonejs.github.io/audio/drum-samples/Kit8/snare.mp3",
+  "bytes": 4276
+ },
+ {
+  "path": "drums/Kit8/hihat.mp3",
+  "source": "https://tonejs.github.io/audio/drum-samples/Kit8/hihat.mp3",
+  "bytes": 2633
+ }
+]

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>P1 – Voice &amp; physical sounds</title>
+<link rel="stylesheet" href="../shared/style.css">
+<script src="../vendor/tone/Tone.js"></script>
+<script>window.Tone || document.write('<script src="https://unpkg.com/tone@14.7.58/build/Tone.js"><\/script>'); /* vendor copy first, CDN fallback */</script>
+<style>
+  .grid { --label: 300px; }
+  .rowhead { display: flex; flex-direction: column; gap: 3px; }
+  .rowhead b { font-size: 1.05rem; }
+  .rowhead small { color: #555; }
+  .rowhead .recline { display: flex; gap: 8px; align-items: center; }
+  .rowhead .status { font-size: .85rem; font-weight: 600; }
+  .level { height: 6px; background: #eee; border-radius: 3px; overflow: hidden; }
+  .level i { display: block; height: 100%; width: 0; background: #2f9e44; }
+  #editor { padding: 14px; margin-top: 10px; }
+  #editor[hidden] { display: none; }
+</style>
+</head>
+<body>
+<div id="transport"></div>
+<div id="grid"></div>
+<h2>My sounds</h2>
+<div id="tray" class="tray"><span class="empty-state" id="trayEmpty">🎤 Record your first sound! It will appear here.</span></div>
+<div id="editor" hidden></div>
+<script type="module">import { mountHeader } from '../shared/ui.js'; mountHeader({ page: 'p1', title: '🎤 Voice music', lead: 'Press <b>🎤 Record</b>, wait for the 4 clicks, then make your sound – it lands in your song!' });</script>
+<script type="module" src="main.js"></script>
+</body>
+</html>

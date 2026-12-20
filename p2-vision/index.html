@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>P2 – Paper &amp; objects (vision)</title>
+<link rel="stylesheet" href="../shared/style.css">
+<script src="../vendor/tone/Tone.js"></script>
+<script>window.Tone || document.write('<script src="https://unpkg.com/tone@14.7.58/build/Tone.js"><\/script>'); /* vendor copy first, CDN fallback */</script>
+<style>
+  .views { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-start; }
+  .views canvas { background: #222; border-radius: 8px; display: block; max-width: 100%; }
+  #cam { cursor: crosshair; }
+  #paper { cursor: copy; background: #fff; }
+  .calib { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 6px 0; }
+  #calibStatus { font-weight: 600; }
+  table.objs { border-collapse: separate; border-spacing: 0; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+  table.objs td, table.objs th { border-bottom: 1px solid var(--border); padding: 6px 8px; font-size: .9rem; text-align: left; }
+  table.objs tr:last-child td { border-bottom: 0; }
+  table.objs th { background: #f6f7f9; color: var(--muted); font-weight: 600; }
+  .views > div { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 8px; }
+  .views canvas { border-radius: 8px; }
+  table.objs input[type=number] { width: 58px; }
+  table.objs input.name { width: 90px; }
+  .swatch { display: inline-block; width: 22px; height: 22px; border-radius: 50%; border: 2px solid #333; vertical-align: middle; }
+  tr.picking { outline: 3px solid #f08c00; }
+  tr.is-off td:not(:first-child) { opacity: .55; }
+  .switch-only { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: .8rem; }
+  tr.is-on .onoff { color: var(--ok); }
+  html:not(.researcher) .calib.locked .calib-only { display: none; }
+  .calib.locked #lock { min-height: 36px; font-size: .85rem; }
+  .tracks .track { display: flex; gap: 10px; align-items: center; padding: 8px 10px; margin: 6px 0; flex-wrap: wrap; }
+  .steps { display: inline-grid; grid-template-columns: repeat(16, 18px); gap: 2px; }
+  .steps { grid-template-columns: repeat(16, 24px); gap: 3px; }
+  .steps button { width: 24px; height: 32px; min-height: 0; padding: 0; border-radius: 6px; box-shadow: none; }
+  .steps button.on { background: var(--accent); border-color: var(--accent-dark); }
+  .steps button:nth-child(4n+1) { border-color: #222; }
+  .steps button.now { outline: 2px solid #e33; }
+  .steps.mini { grid-template-columns: repeat(16, 8px); gap: 2px; }
+  .steps.mini i { height: 16px; background: #e2e5ea; border-radius: 2px; }
+  .steps.mini i.on { background: var(--accent); }
+  .steps.mini i:nth-child(4n+1) { box-shadow: inset 1px 0 0 #555; }
+  .tracks .track.selected { outline: 3px solid var(--accent); }
+</style>
+</head>
+<body>
+<div id="transport"></div>
+<div class="calib">
+  <button id="startCam" class="calib-only">📷 Start camera</button>
+  <button id="resetCorners" class="calib-only">↺ Click corners again</button>
+  <button id="lock">🔒 Lock calibration</button>
+  <label class="calib-only">Paper: <select id="orient"><option value="landscape">landscape (11 × 8.5)</option><option value="portrait">portrait (8.5 × 11)</option></select></label>
+  <label class="researcher-only"><input type="checkbox" id="showMask"> show colour mask</label>
+  <label class="researcher-only"><input type="checkbox" id="mpToggle"> 🤖 everyday objects (MediaPipe)</label>
+  <span id="calibStatus"></span>
+</div>
+<div class="calib researcher-only filters" title="False-detection filters (defaults in shared/config.js)">
+  <b>Filters:</b>
+  <label><input type="checkbox" data-filter="maxArea"> ignore huge areas (cloth)</label>
+  <label><input type="checkbox" data-filter="largest"> largest blob only</label>
+  <label><input type="checkbox" data-filter="edge"> ignore blobs at the paper edge</label>
+  <label><input type="checkbox" data-filter="skin"> ignore skin tones</label>
+  <label><input type="checkbox" id="handToggle"> ✋ hand mask</label> <span id="handStatus" class="muted"></span>
+</div>
+<div class="views">
+  <div><div class="muted">Camera (click here)</div><canvas id="cam" width="640" height="480"></canvas></div>
+  <div><div class="muted">Paper, seen from above</div><canvas id="paper" width="440" height="340"></canvas></div>
+</div>
+<h2>Objects <button id="addObj">+ Add colour</button> <span class="muted">Turn an object ON to hear it.</span></h2>
+<table class="objs"><thead><tr><th>Sound</th><th></th><th>Name</th><th class="researcher-only">Hue</th><th class="researcher-only">± tol</th><th class="researcher-only">min sat</th><th class="researcher-only">min bright</th><th class="researcher-only">Position (x, y)</th><th id="soundHead"></th><th></th></tr></thead><tbody id="objRows"></tbody></table>
+<div id="soundUi"></div>
+<video id="video" playsinline muted hidden></video>
+<script type="module">import { mountHeader } from '../shared/ui.js'; mountHeader({ page: 'p2', title: '📄 Music on paper', lead: 'Put coloured things on the paper and move them: left ↔ right changes the note, up ↕ down the volume.' });</script>
+<script type="module" src="main.js"></script>
+</body>
+</html>

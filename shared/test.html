@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>Engine + grid test</title>
+<link rel="stylesheet" href="style.css">
+<script src="../vendor/tone/Tone.js"></script>
+<script>window.Tone || document.write('<script src="https://unpkg.com/tone@14.7.58/build/Tone.js"><\/script>'); /* vendor copy first, CDN fallback */</script>
+</head>
+<body>
+<div id="transport"></div>
+<p><button id="testSynth">🔊 Test synth (C-E-G-C)</button></p>
+<h2>Test clips</h2>
+<div id="tray" class="tray"></div>
+<h2>Grid</h2>
+<div id="grid"></div>
+<pre id="status" class="muted"></pre>
+<script type="module">import { mountHeader } from './ui.js'; mountHeader({ page: 'test', title: '🧪 Engine test', lead: 'Drag the test blocks onto the grid and press Play. Click a placed block to remove it.' });</script>
+<script type="module" src="test.js"></script>
+</body>
+</html>

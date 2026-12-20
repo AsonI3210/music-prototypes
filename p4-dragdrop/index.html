@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>P4 – Drag &amp; drop loops</title>
+<link rel="stylesheet" href="../shared/style.css">
+<script src="../vendor/tone/Tone.js"></script>
+<script>window.Tone || document.write('<script src="https://unpkg.com/tone@14.7.58/build/Tone.js"><\/script>'); /* vendor copy first, CDN fallback */</script>
+<style>
+  .palette { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .palette .cat { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 8px; display: flex; flex-direction: column; gap: 6px; }
+  .palette .cat h3 { margin: 0 0 4px; font-size: 1rem; }
+  .palette .cat.mixes { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; align-items: center; }
+  .palette .cat.mixes h3 { margin-right: 8px; }
+</style>
+</head>
+<body>
+<div id="transport"></div>
+<div id="palette" class="palette"><p class="muted" id="loading">⏳ Loading instruments…</p></div>
+<div id="editor" hidden></div>
+<h2>Your song <button id="clear">🗑 Clear all</button></h2>
+<div id="grid"></div>
+<footer class="muted" id="attribution" style="margin-top:20px;font-size:.8rem"></footer>
+<script type="module">import { mountHeader } from '../shared/ui.js'; mountHeader({ page: 'p4', title: '🧱 Music blocks', lead: 'Click a block to hear it and change it, then drag it into your song. Every block fits with every other block!' });</script>
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>Diagnostics – music prototypes</title>
+<link rel="stylesheet" href="../shared/style.css">
+<script src="../vendor/tone/Tone.js"></script>
+<script>window.Tone || document.write('<script src="https://unpkg.com/tone@14.7.58/build/Tone.js"><\/script>'); /* vendor copy first, CDN fallback */</script>
+<style>
+  body { max-width: 980px; }
+  .test { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 10px 12px; margin: 8px 0; }
+  .test h3 { margin: 0 0 4px; font-size: 1.05rem; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .test .how { color: #555; font-size: .9rem; margin: 2px 0 6px; }
+  .test .res { font-weight: 600; white-space: pre-wrap; }
+  .badge { font-size: .8rem; padding: 2px 8px; border-radius: 10px; background: #eee; font-weight: 600; }
+  .badge.ok { background: #d3f9d8; color: #2b8a3e; }
+  .badge.warn { background: #fff3bf; color: #a35f00; }
+  .badge.fail { background: #ffe3e3; color: #c92a2a; }
+  .badge.run { background: #d0ebff; color: #1864ab; }
+  #summary { white-space: pre-wrap; background: #f8f9fa; border: 1px solid #ddd; border-radius: 8px; padding: 8px; font-family: monospace; font-size: .85rem; }
+  #camView { display: flex; gap: 10px; flex-wrap: wrap; }
+  #camView video, #camView canvas { max-width: 300px; border-radius: 6px; background: #222; }
+  .top { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .top .big { font-size: 1.15rem; padding: 8px 18px; }
+</style>
+</head>
+<body>
+<div class="top">
+  <button id="runAll" class="big">▶ Run all</button>
+  <button id="copy" disabled>📋 Copy results</button>
+  <button id="download" disabled>💾 Download results</button>
+  <span id="overall" class="muted"></span>
+</div>
+<div id="tests"></div>
+<h2>Results</h2>
+<div id="summary" class="muted">Press ▶ Run all.</div>
+<script type="module">import { mountHeader } from '../shared/ui.js'; mountHeader({ page: 'diagnostics', title: '🩺 Diagnostics', lead: 'Checks the mic, speakers, camera and speed of this computer. Use the <b>speakers</b>, keep the room quiet, press <b>▶ Run all</b>.' });</script>
+<script type="module" src="main.js"></script>
+</body>
+</html>
